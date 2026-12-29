@@ -7,7 +7,7 @@ Java Swing kullanılarak geliştirilmiş, Nesne Yönelimli Programlama (OOP) ilk
 - **Anlık Doğrulama ve Kilitleme:** Doğru girilen sayılar kilitlenir, yanlış girilen sayılar kırmızı ile vurgulanır.
 - **3 Hata Hakkı:** Toplam 3 hatalı hamlede oyun sona erer ve sıfırlanır.
 - **Geri Al (Undo):** Yapılan son yanlış hamleyi tek tıkla geri alma.
-- **Görsel Vurgulama:** Seçili hücrenin bulunduğu satır, sütun ve 3x3'lük bölge otomatik olarak renklendirilir.
+- **Görsel Vurgulama:** Seçili hücrenin bulunduğu satır, sütun ve 3x3'lük bölge otomatik olarak renklendirilir. 
 
 ## Kullanılan OOP Kavramları
 - **Abstraction (Soyutlama):** `Hucre` soyut sınıfı (`abstract class`) ve `Komut` arayüzü (`interface`).
